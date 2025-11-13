@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDshop | Boutique e-commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#2c3e50">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="description" content="JDshop - Votre boutique en ligne pour vêtements, chaussures, accessoires et appareils électroniques. Livraison rapide et sécurisée.">
+</head>
+<body>
+    <header id="head">
+        <nav id="nav">
+            <div class="burger" id="menu-burger">&#9776;</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#head">Home</a></li>
+                <li><a href="#cloths">Vêtements</a></li>
+                <li><a href="#choes">Chaussures</a></li>
+                <li><a href="#acc">Accessoires</a></li>
+                <li><a href="#Mode">Montres</a></li>
+                <li><a href="#elect">Électronique</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#CONTACT">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <div class="logo">
+            <h1>JD<span style="color: var(--accent-color);">Shop</span></h1>
+        </div>
+        
+        <div class="head-bar">
+            <div id="search-bar">
+                <input type="text" id="search-input" placeholder="Rechercher un produit..." aria-label="Recherche de produit">
+                <button id="search-button">Rechercher</button>
+            </div>
+        </div>
+        
+        <div class="form-container" style="justify-items: right;">
+            <form id="languageForm" style="opacity: 0.4;">
+                <select id="language-select">
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                    <option value="es">Español</option>
+                    <option value="de">Deutsch</option>
+                </select>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section id="caroussel">
+            <div id="carousel">
+                <div class="carousel-container">
+                    <div class="slides">
+                        <video autoplay loop muted playsinline>
+                            <source src="imgproducts/expo.mp4" type="video/mp4">
+                            Votre navigateur ne supporte pas la vidéo.
+                        </video>
+                    </div>
+                    <div class="slides"><img src="imgproducts/article1.jpg" alt="Image 1" loading="eager"></div>
+                    <div class="slides"><img src="imgproducts/vet6.jpg" alt="Image 2" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/a.jpg" alt="Image 4" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/article2.jpg" alt="Image 5" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/elect1.jpg" alt="Image 6" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/sac.jpg" alt="Image 7" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/montre.jpg" alt="Image 8" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/ch10.jpg" alt="Image 9" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/elect2.jpg" alt="Image 10" loading="lazy"></div>
+                    <div class="slides"><img src="imgproducts/montre9.jpg" alt="Image 11" loading="lazy"></div>
+                </div>
+                <button class="carousel-button prev" aria-label="Image précédente">&#10094;</button>
+                <button class="carousel-button next" aria-label="Image suivante">&#10095;</button>
+            </div>
+        </section>
+        
+        <div id="cart">
+            <a href="#cart-details"><img src="img_index/panier.png" alt="Panier"></a>
+            <span id="cart-count">0</span>
+        </div>
+        
+        
+           <section id="cloths" style="margin : 0 90px 0 70px;" >
+            <h2>Vetements&nbsp; <a href=""><img src="img_index/more.png" alt="" style="height: 15px;background-color: blue;border-radius: 20px;color: yellow;"></a></h2>
+            <div class="product-grid">
+
+                        <div class="product" data-id="vet001" data-name="Produit 1" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/vet1.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet002" data-name="jacket sans manche" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/vet2.jpg" alt="">
+                                <div>
+                                    <h3>jacket sans manche</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet003" data-name="Survet casa de Papel" data-price="50">
+                            <div class="card">
+                                <img src="imgproducts/survet.jpg" alt="">
+                                <div>
+                                    <h3>Survet casa de Papel </h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="vet004" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet3.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet005" data-name="Pantalon cargo" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet4.jpg" alt="">
+                                <div>
+                                    <h3>Pantalon cargo</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet006" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet5.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet007" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet6.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet012" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet7.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet008" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet9.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet009" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/vet8.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet010" data-name="polo" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/vet10.jpg" alt="">
+                                <div>
+                                    <h3>Polo</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="vet011" data-name="maillot real madrid" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/vet11.jpg" alt="">
+                                <div>
+                                    <h3>Maillot REAL MADRID</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+
+            </div>  
+        </section>
+    <br>
+    <br>
+        <section id="choes" style="margin : 0 90px 0 70px;" >
+            <h2>Chaussures&nbsp; <a href=""><img src="img_index/more.png" alt="" style="height: 15px;background-color: blue;border-radius: 20px;color: yellow;"></a></h2> 
+                <div class="product-grid">
+
+                        <div class="product" data-id="1" data-name="tennis samba" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/ch1.jpg" alt="">
+                                <div>
+                                    <h3>Tennis Samba</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name="sebago geogra" data-price="30">
+                                <div class="card">
+                                    <img src="imgproducts/ch2.jpg" alt="">
+                                    <div>
+                                        <h3>Sebago geogra</h3>
+                                        <p>Prix: 30€</p>
+                                        <button class="add-to-cart">Ajouter au panier</button>
+                                    </div>   
+                                </div>   
+                        </div>
+
+                        <div class="product" data-id="2" data-name="tennis nike air" data-price="50">
+                                <div class="card">
+                                    <img src="imgproducts/ch3.jpg" alt="">
+                                    <div>
+                                        <h3>Tennis NIKE </h3>
+                                        <p>Prix: 30€</p>
+                                        <button class="add-to-cart">Ajouter au panier</button>
+                                    </div>   
+                                </div>   
+                        </div>
+                        
+                        <div class="product" data-id="3" data-name=" Barbouche HERMES" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch4.jpg" alt="">
+                                <div>
+                                    <h3>Barbouche HERMES </h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch5.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Bottine" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch7.jpg" alt="">
+                                <div>
+                                    <h3>Bottine</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch8.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch9.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch6.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="barbouche" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/ch11.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name=" " data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/ch13.jpg" alt="">
+                                <div>
+                                    <h3> </h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name=" " data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/ch12.jpg" alt="">
+                                <div>
+                                    <h3> </h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                </div>       
+        </section>
+    <br>
+    <br>
+        <section id="acc" style="margin : 0 90px 0 70px;" >
+            <h2>accessoires&nbsp; <a href=""><img src="img_index/more.png" alt="" style="height: 15px;background-color: blue;border-radius: 20px;color: yellow;"></a></h2>
+                <div class="product-grid">
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/acc1.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                                <div class="card">
+                                    <img src="imgproducts/acc3.jpg" alt="">
+                                    <div>
+                                        <h3>Produit 1</h3>
+                                        <p>Prix: 30€</p>
+                                        <button class="add-to-cart">Ajouter au panier</button>
+                                    </div>   
+                                </div>   
+                        </div>
+
+                        <div class="product" data-id="2" data-name="Produit 2" data-price="50">
+                            <div class="card">
+                                <img src="imgproducts/acc6.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/acc5.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/acc7.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/acc2.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/acc4.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/a.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/mode1.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/acc8.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="1" data-name="jacket sans manche" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/acc10.jpg" alt="">
+                                <div>
+                                    <h3>jacket sans manche</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name="jacket sans manche" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/acc9.jpg" alt="">
+                                <div>
+                                    <h3>jacket sans manche</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                </div>       
+        </section>
+    <br>
+    <br>
+        <section id="Mode" style="margin : 0 90px 0 70px;" >
+            <h2>MONTRES&nbsp; <a href=""><img src="img_index/more.png" alt="" style="height: 15px;background-color: blue;border-radius: 20px;color: yellow;"></a></h2>
+                <div class="product-grid">
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/mode2.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                                <div class="card">
+                                    <img src="imgproducts/montre4.jpg" alt="">
+                                    <div>
+                                        <h3>Produit 1</h3>
+                                        <p>Prix: 30€</p>
+                                        <button class="add-to-cart">Ajouter au panier</button>
+                                    </div>   
+                                </div>   
+                        </div>
+
+                        <div class="product" data-id="2" data-name="Produit 2" data-price="50">
+                            <div class="card">
+                                <img src="imgproducts/montre3.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre5.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre6.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre8.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre10.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montr1.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre11.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/montre9e.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="1" data-name=" " data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/montre9.jpg" alt="">
+                                <div>
+                                    <h3>jacket sans manche</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name=" " data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/montre7.jpg" alt="">
+                                <div>
+                                    <h3>jacket sans manche</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                </div>       
+        </section>
+    <br>
+    <br>
+        <section id="elect" style="margin : 0 90px 0 70px;" >
+            <h2>APPAREILS a la pointe de la tech&nbsp; <a href=""><img src="img_index/more.png" alt="" style="height: 15px;background-color: blue;border-radius: 20px;color: yellow;"></a></h2>
+                <div class="product-grid">
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/elect1.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                    <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                                <div class="card">
+                                    <img src="imgproducts/elect2.jpg" alt="">
+                                    <div>
+                                        <h3>Produit 1</h3>
+                                        <p>Prix: 30€</p>
+                                        <button class="add-to-cart">Ajouter au panier</button>
+                                    </div>   
+                                </div>     
+                        </div>
+
+                        <div class="product" data-id="2" data-name="Produit 2" data-price="50">
+                            <div class="card">
+                                <img src="imgproducts/elect3.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                        
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect4.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect5.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect6.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect7.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect8.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect9.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+
+                        <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                            <div class="card">
+                                <img src="imgproducts/elect10.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>     
+                    </div>
+
+                    <div class="product" data-id="1" data-name="Produit 1" data-price="30">
+                        <div class="card">
+                            <img src="imgproducts/elect11.jpg" alt="">
+                            <div>
+                                <h3>Produit 1</h3>
+                                <p>Prix: 30€</p>
+                                <button class="add-to-cart">Ajouter au panier</button>
+                            </div>   
+                        </div>     
+                </div>
+
+                        <div class="product" data-id="3" data-name="Produit 3" data-price="20">
+                            <div class="card">
+                                <img src="imgproducts/elect12.jpg" alt="">
+                                <div>
+                                    <h3>Produit 1</h3>
+                                    <p>Prix: 30€</p>
+                                    <button class="add-to-cart">Ajouter au panier</button>
+                                </div>   
+                            </div>   
+                        </div>
+                </div>       
+        </section>
+
+        
+        <section id="cart-details">
+            <h2>Votre Panier</h2>
+            <table id="cart-items">
+                <thead>
+                    <tr>
+                        <th>Produit</th>
+                        <th>Quantité & Prix</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Contenu dynamique -->
+                </tbody>
+            </table>
+            <p>Total : <span id="cart-total">0</span>€</p>
+            <button id="clear-cart" style="background-color: red;">Vider le panier</button>
+        </section>
+        
+        <section id="checkout">
+            <h2>Finalisation de la Commande</h2>
+            <form id="checkout-form" novalidate>
+                <div class="content-grid">
+                    <div class="card" style="margin: 10px;">
+                        <h3>Coordonnées</h3>
+                        <label for="name">Nom & Prénom :</label>
+                        <input type="text" id="name" name="nom" placeholder="Nom du réceptionniste" required>
+                        <label for="delivery-location">Adresse de Livraison:</label>
+                        <input type="text" id="delivery-location" required placeholder="Région/Ville/Quartier">
+                        <label for="phone">Téléphone du destinataire :</label>
+                        <input type="tel" id="phone" required pattern="[0-9]+">
+                    </div>
+                    <div class="card">
+                        <h3>Moyen de Paiement</h3>
+                        <div class="payment-img">
+                            <img src="img_index/mastercard.jpg" alt="Mastercard">
+                            <img src="img_index/paypal.jpg" alt="PayPal">
+                            <img src="img_index/visa.jpg" alt="Visa">
+                            <img src="img_index/mtn.jpg" alt="MTN">
+                            <img src="img_index/oran.jpg" alt="Orange">
+                        </div>
+                        <label for="payment-method">Méthode de paiement:</label>
+                        <select id="payment-method" required>
+                            <option value="">Choisissez...</option>
+                            <option value="card">Carte bancaire</option>
+                            <option value="paypal">PayPal</option>
+                            <option value="mobile">Mobile Money</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit">Valider la Commande</button>
+            </form>
+        </section>
+        
+        <!-- Sections about et contact restent similaires -->
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 <span style="color: green;">J</span><span style="color: red;">D</span> <span style="color: yellow;">shop</span></p>
+    </footer>
+
+    <script src="js_app.js"></script>
+</body>
+</html>
